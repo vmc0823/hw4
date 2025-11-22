@@ -1,0 +1,39 @@
+<%- include('partials/header.ejs') %>
+
+<body>
+  <header>
+    <h1>Binary Analysis Desktop Application</h1>
+  </header>
+
+  <hr>
+
+<%- include('partials/nav.ejs') %>
+
+    <main>
+      <div class="hero-text">
+        <p>
+          Below are some wireframes from my design process. 
+          I planned the layouts early and refined them through mentor feedback to improve clarity, navigation, and task flow.
+        </p>
+        
+    <section>
+    <figure>
+    <img src="/img/index_page.png" alt="Wireframe: Main page" width="520">
+    <figcaption>Initial interface.</figcaption>
+      </figure>
+
+      <figure>
+        <img src="/img/general_config.png" alt="Wireframe: configure analysis or settings" width="520">
+        <figcaption>Configure analysis sets architecture type and the desired analysis timeout in minutes</figcaption>
+      </figure>
+      <figure>
+        <img src="/img/advanced_analysis.png" alt="Wireframe: configure analysis or settings" width="520">
+        <figcaption>Advanced tab sets the maximum number of arguments in the CLI</figcaption>
+      </figure>
+    </section>
+    </div>
+    </main>
+
+<%- include('partials/footer.ejs') %>
+</body>
+</html>

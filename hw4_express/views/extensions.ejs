@@ -1,0 +1,36 @@
+<%- include('partials/header.ejs') %>
+<body>
+  <header>
+    <h1>Binary Analysis Desktop Application</h1>
+  </header>
+
+  <hr>
+
+<%- include('partials/nav.ejs') %>
+
+  <main>
+    <section class="content">
+      <h2>Common <a href="https://www.npmjs.com/package/binary-extensions" target="_blank" rel="noopener noreferrer">
+        Binary File Extensions
+      </a></h2>
+      <p>
+        Below is a small sample of common binary file extensions, pulled dynamically from the
+        <code>binary-extensions</code> npm package on the server side.
+      </p>
+
+      <p>
+        The package currently contains <strong><%= totalExts %></strong> binary extensions.
+        Here we show the first <strong><%= sampleExts.length %></strong> entries:
+      </p>
+
+      <ul>
+        <% sampleExts.forEach(ext => { %>
+          <li><code>.<%= ext %></code></li>
+        <% }) %>
+      </ul>
+    </section>
+  </main>
+
+<%- include('partials/footer.ejs') %>
+</body>
+</html>
